@@ -4,7 +4,6 @@ title: "TuxBot v3 Evolution: Investigating an IoT Botnet"
 date: 2026-12-07
 published_at: '2026-12-07T08:50:34Z'
 research_date_label: 'Original publication'
-original_publication_url: https://coreack.com/blog/tuxbot-v3-evolution-iot-botnet-coreack-dfir-threat-research
 research_update_published_at: '2026-12-07T09:15:05Z'
 research_date: 2026-07-18
 last_modified_at: '2026-12-07T09:14:19Z'
@@ -257,7 +256,7 @@ AI-assisted development is an interesting aspect of the case, but it does not ch
 
 ## References
 
-- CoreAck Threat Intelligence and DFIR Research, [TuxBot v3 Evolution IoT Botnet](https://coreack.com/blog/tuxbot-v3-evolution-iot-botnet-coreack-dfir-threat-research), July 18, 2026. Original DFIR assessment on which this article is based.
+- *TuxBot v3 Evolution IoT Botnet*, July 18, 2026. Previously published DFIR assessment; this personal-site article is an expanded adaptation, not a first publication.
 - Palo Alto Networks Unit 42, Asher Davila, Chris Navarrete and Doel Santos, [TuxBot v3: Inside an IoT Botnet Framework With LLM-Assisted Development](https://unit42.paloaltonetworks.com/tuxbot-v3-evolution-iot-botnet/), July 15, 2026. Original discovery, source-code analysis and published indicators.
 - NIST, [Guide to Integrating Forensic Techniques into Incident Response (SP 800-86)](https://doi.org/10.6028/NIST.SP.800-86).
 
