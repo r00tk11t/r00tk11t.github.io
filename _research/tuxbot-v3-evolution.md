@@ -1,7 +1,7 @@
 ---
 layout: research-article
 title: "TuxBot v3 Evolution: Investigating an IoT Botnet"
-date: 2026-12-07
+date: 2026-09-01
 topic: "Malware Analysis"
 description: "A practical DFIR perspective on TuxBot v3, its operational capabilities, Linux persistence, network evidence and fleet-wide compromise assessment."
 author: "Elsayed Elrefaei"
