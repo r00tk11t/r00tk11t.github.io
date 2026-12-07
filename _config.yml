@@ -16,14 +16,14 @@ minimal_mistakes_skin    : "dark" # "air", "aqua", "contrast", "dark", "dirt", "
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Site Title"
+title                    : "r00tk11t | Security Research"
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
-name                     : "Your Name"
-description              : "An amazing website."
-url                      : # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : # the subpath of your site, e.g. "/blog"
-repository               : # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
+name                     : "r00tk11t"
+description              : "Cybersecurity research, digital forensics, incident response and threat analysis."
+url                      : "https://r00tk11t.github.io"
+baseurl                  : ""
+repository               : "r00tk11t/r00tk11t.github.io"
 teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
 logo                     : # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
 masthead_title           : # overrides the website title displayed in the masthead, use " " for no title
@@ -93,10 +93,10 @@ analytics:
 
 # Site Author
 author:
-  name             : "Just Test"
+  name             : "r00tk11t"
   avatar           : # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "I am an **amazing** person."
-  location         : "Somewhere"
+  bio              : "Cybersecurity researcher."
+  location         :
   email            :
   links:
     - label: "Email"
@@ -146,6 +146,8 @@ include:
   - .htaccess
   - _pages
 exclude:
+  - _posts
+  - RESEARCH-PUBLISHING.md
   - "*.sublime-project"
   - "*.sublime-workspace"
   - vendor
@@ -207,14 +209,11 @@ sass:
 
 # Outputting
 permalink: /:categories/:title/
-paginate: 5 # amount of posts to show
-paginate_path: /page:num/
 timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins (previously gems:)
 plugins:
-  - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
   - jekyll-feed
@@ -222,7 +221,6 @@ plugins:
 
 # mimic GitHub Pages with --safe
 whitelist:
-  - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
   - jekyll-feed
@@ -279,3 +277,12 @@ defaults:
       comments: # true
       share: true
       related: true
+
+collections:
+  research:
+    output: true
+    permalink: /research/:name/
+feed:
+  collections:
+    research:
+      path: "/research.xml"

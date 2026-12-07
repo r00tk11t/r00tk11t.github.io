@@ -1,4 +1,35 @@
 ---
-layout: home
-author_profile: true
+layout: research-site
+title: Security Research
+description: Independent technical research and field notes on cybersecurity.
 ---
+<section class="hero" id="top">
+  <p class="eyebrow"><span class="status-dot"></span> INDEPENDENT RESEARCH / FIELD NOTES</p>
+  <h1>Investigate.<br>Analyze.<br><span>Understand.</span></h1>
+  <p class="lede">Technical research into cyber threats, digital evidence, vulnerability analysis and the systems behind modern attacks.</p>
+  <div class="actions"><a class="primary" href="#research">Explore research <span aria-hidden="true">↗</span></a><a class="secondary" href="{{ '/about/' | relative_url }}">About the researcher</a></div>
+  <div class="signal" aria-hidden="true"><span>01 / OBSERVE</span><span>02 / CORRELATE</span><span>03 / DOCUMENT</span></div>
+</section>
+<section id="research" class="section">
+  <div class="section-top"><div><p class="eyebrow">01 / LIBRARY</p><h2>Research archive</h2></div><span class="muted">{{ site.research.size }} published</span></div>
+  <div class="filters"><label class="search-label" for="research-search">Search research</label><input type="search" id="research-search" placeholder="Search titles, topics, CVEs…" autocomplete="off"><label class="search-label" for="research-topic">Topic</label><select id="research-topic"><option value="">All topics</option><option>DFIR</option><option>Threat Intelligence</option><option>Malware Analysis</option><option>Vulnerability Research</option><option>Detection Engineering</option><option>Web3 Security</option><option>OT / ICS Security</option></select></div>
+  <div id="research-list" class="article-list">
+  {% assign reports = site.research | sort: 'date' | reverse %}
+  {% for report in reports %}
+  <article class="research-card" data-topic="{{ report.topic | escape }}" data-search="{{ report.title | append: ' ' | append: report.description | append: ' ' | append: report.topic | escape }}">
+    <div class="article-meta"><span class="topic">{{ report.topic | default: 'Research' | escape }}</span><time datetime="{{ report.date | date_to_xmlschema }}">{{ report.date | date: "%d %b %Y" }}</time></div>
+    <h3><a href="{{ report.url | relative_url }}">{{ report.title | escape }}</a></h3><p>{{ report.description | default: report.excerpt | strip_html | escape }}</p>
+    <a class="read" href="{{ report.url | relative_url }}">Read research <span aria-hidden="true">↗</span></a>
+  </article>
+  {% endfor %}
+  {% if reports.size == 0 %}<div class="empty"><span class="empty-mark" aria-hidden="true">[ 00 ]</span><h3>Research archive is ready.</h3><p>New technical articles and documented findings will appear here when published.</p></div>{% endif %}
+  </div>
+  <p id="no-results" class="empty" hidden role="status">No research matches your filters.</p>
+</section>
+<section class="section" id="topics"><div class="section-top"><div><p class="eyebrow">02 / FOCUS AREAS</p><h2>Research domains</h2></div></div>
+<div class="domains">
+{% assign topics = 'DFIR|Threat Intelligence|Malware Analysis|Vulnerability Research|Detection Engineering|Web3 Security|OT / ICS Security' | split: '|' %}
+{% assign descriptions = 'Incident reconstruction and digital evidence.|Adversary behavior, campaigns and TTPs.|Static and dynamic analysis of malicious software.|CVE analysis and responsible disclosure.|Detection logic, telemetry and hunting.|Blockchain and decentralized protocol security.|Industrial systems and cyber-physical security.' | split: '|' %}
+{% for topic in topics %}<button class="domain" type="button" data-filter="{{ topic | escape }}"><span class="domain-num">0{{ forloop.index }}</span><strong>{{ topic }}</strong><span>{{ descriptions[forloop.index0] }}</span><span class="domain-arrow" aria-hidden="true">↗</span></button>{% endfor %}
+</div></section>
+<script src="{{ '/assets/js/research-site.js' | relative_url }}" defer></script>
