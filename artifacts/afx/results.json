@@ -1,0 +1,31 @@
+{
+  "result": {
+    "total": 10000,
+    "threshold": 6667,
+    "attributed": 7142,
+    "margin": 475,
+    "signatureCount": 5,
+    "minimumPossibleWeight": 7142,
+    "maximumPossibleWeight": 7144,
+    "receiptFieldsMatch": true,
+    "elapsedSeconds": 210,
+    "amountBaseUnits": "24150000000000",
+    "baselineAmountBaseUnits": "10234300",
+    "baselineSignatureCount": 7,
+    "baselineEvent": "FailedWithdrawal"
+  },
+  "checks": [
+    "total",
+    "threshold",
+    "reported power",
+    "possible five signer range",
+    "receipt correlation",
+    "elapsed",
+    "amount",
+    "baseline event",
+    "mismatching receipt rejected",
+    "duplicate attribution rejected"
+  ],
+  "validationDate": "2026-12-07",
+  "scope": "Deterministic calculations and cross-field checks against manually transcribed public transaction data; not independent signer recovery."
+}

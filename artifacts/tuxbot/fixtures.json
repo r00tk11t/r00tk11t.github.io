@@ -1,0 +1,110 @@
+[
+  {
+    "id": "c2-port",
+    "event": {
+      "type": "network",
+      "direction": "outbound",
+      "protocol": "tcp",
+      "destination": "209.182.237.133",
+      "port": 1999
+    },
+    "expected": [
+      "historical-infrastructure"
+    ]
+  },
+  {
+    "id": "c2-alt",
+    "event": {
+      "type": "network",
+      "direction": "outbound",
+      "protocol": "tcp",
+      "destination": "209.182.237.133",
+      "port": 31337
+    },
+    "expected": [
+      "historical-infrastructure"
+    ]
+  },
+  {
+    "id": "delivery",
+    "event": {
+      "type": "network",
+      "direction": "outbound",
+      "protocol": "tcp",
+      "destination": "185.10.68.127",
+      "port": 80
+    },
+    "expected": [
+      "historical-infrastructure"
+    ]
+  },
+  {
+    "id": "wrong-port",
+    "event": {
+      "type": "network",
+      "direction": "outbound",
+      "protocol": "tcp",
+      "destination": "209.182.237.133",
+      "port": 443
+    },
+    "expected": []
+  },
+  {
+    "id": "unrelated",
+    "event": {
+      "type": "network",
+      "direction": "outbound",
+      "protocol": "tcp",
+      "destination": "192.0.2.10",
+      "port": 1999
+    },
+    "expected": []
+  },
+  {
+    "id": "inbound",
+    "event": {
+      "type": "network",
+      "direction": "inbound",
+      "protocol": "tcp",
+      "destination": "209.182.237.133",
+      "port": 1999
+    },
+    "expected": []
+  },
+  {
+    "id": "service",
+    "event": {
+      "type": "file",
+      "path": "/etc/systemd/system/sd-pam.service"
+    },
+    "expected": [
+      "service-artifact"
+    ]
+  },
+  {
+    "id": "similar-service",
+    "event": {
+      "type": "file",
+      "path": "/etc/systemd/system/sd-pam.service.bak"
+    },
+    "expected": []
+  },
+  {
+    "id": "hash",
+    "event": {
+      "type": "file",
+      "sha256": "71dfbb171eca4ef9d02ff630b56e5283bbef7b375d4dbe9e8c9531bef312fa8d"
+    },
+    "expected": [
+      "known-file-hash"
+    ]
+  },
+  {
+    "id": "unrelated-hash",
+    "event": {
+      "type": "file",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "expected": []
+  }
+]

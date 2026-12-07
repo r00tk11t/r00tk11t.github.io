@@ -23,7 +23,7 @@ Digital forensics, incident reconstruction, malware analysis, threat intelligenc
 
 ## Connect
 
-[GitHub profile](https://github.com/r00tk11t)
+[GitHub profile](https://github.com/r00tk11t) · [Securelist author profile](https://securelist.com/author/elsayedelrefaei/) · [Selected publications](/publications/)
 
 </div>
 </section>

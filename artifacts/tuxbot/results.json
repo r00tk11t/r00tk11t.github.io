@@ -1,0 +1,46 @@
+{
+  "validationDate": "2026-12-07",
+  "type": "Synthetic reference matcher tests, not live engine validation",
+  "results": [
+    {
+      "id": "c2-port",
+      "pass": true
+    },
+    {
+      "id": "c2-alt",
+      "pass": true
+    },
+    {
+      "id": "delivery",
+      "pass": true
+    },
+    {
+      "id": "wrong-port",
+      "pass": true
+    },
+    {
+      "id": "unrelated",
+      "pass": true
+    },
+    {
+      "id": "inbound",
+      "pass": true
+    },
+    {
+      "id": "service",
+      "pass": true
+    },
+    {
+      "id": "similar-service",
+      "pass": true
+    },
+    {
+      "id": "hash",
+      "pass": true
+    },
+    {
+      "id": "unrelated-hash",
+      "pass": true
+    }
+  ]
+}

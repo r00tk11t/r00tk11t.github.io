@@ -1,7 +1,12 @@
 ---
 layout: research-article
 title: "TuxBot v3 Evolution: Investigating an IoT Botnet"
-date: 2026-09-01
+date: 2026-12-07
+research_date: 2026-07-18
+last_modified_at: 2026-12-07
+version: '1.1'
+artifact_url: /artifacts/tuxbot/
+citation_key: elrefaei2026tuxbot
 topic: "Malware Analysis"
 description: "A practical DFIR perspective on TuxBot v3, its operational capabilities, Linux persistence, network evidence and fleet-wide compromise assessment."
 author: "Elsayed Elrefaei"
@@ -184,6 +189,35 @@ level: medium
 ```
 
 The rule needs file-event coverage and local validation. It detects a reported artifact, not every form of TuxBot persistence.
+
+## Reproducible detection assessment
+
+The public sample metadata provides a useful cross-architecture comparison, although the binaries themselves were not independently acquired.
+
+| SHA-256 prefix | Reported architecture | Reported file size |
+| --- | --- | ---: |
+| 71dfbb171eca | x86-64 | 2,274,688 bytes |
+| 511d3ffb4091 | ARM 32-bit | 163,121 bytes |
+| 6aa4034dc7a28 | ARM 32-bit | 163,120 bytes |
+
+The large size difference does not establish functionality or lineage. It illustrates why an inventory-based hash hunt must include the known architecture variants rather than expect one portable file signature.
+
+I created a small, deterministic detection evaluation fixture to exercise three hypotheses: outbound connections matching reported infrastructure and ports, a reported service artifact, and known file hashes. The fixture contains five positive network/file cases plus one alternate-port case and four negative controls. Ten of ten checks passed against the reference matcher. The tests cover wrong ports, unrelated destinations, inbound traffic, similar filenames and unrelated hashes. These are synthetic unit tests, not measured real-world detection rates and not a substitute for running Sigma or Suricata in the target environment.
+
+The [research artifact pack](/artifacts/tuxbot/) contains the fixture, reference matcher, experimental Sigma and Suricata rules, and a KQL hunt. A matching event is a lead for investigation, not proof that a device is infected.
+
+### ATT&CK mapping
+
+| Observed or reported behavior | Technique |
+| --- | --- |
+| Credential guessing | T1110.001 Password Guessing |
+| Network scanning | T1046 Network Service Discovery |
+| Systemd persistence | T1543.002 Systemd Service |
+| Cron persistence | T1053.003 Cron |
+| Encrypted communication | T1573 Encrypted Channel |
+| Network flooding | T1498 Network Denial of Service |
+
+The mapping describes reported family capabilities, not independently observed execution on a victim system. The technique definitions are available in [MITRE ATT&CK](https://attack.mitre.org/).
 
 ## DDoS investigation
 

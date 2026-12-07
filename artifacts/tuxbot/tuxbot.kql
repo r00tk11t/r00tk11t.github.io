@@ -1,0 +1,6 @@
+// Historical IOC hunting; adapt direction and network schema to local telemetry.
+CommonSecurityLog
+| where TimeGenerated > ago(30d)
+| where (DestinationIP == "209.182.237.133" and DestinationPort in (1999,31337,2222,9999)) or (DestinationIP == "185.10.68.127" and DestinationPort == 80)
+| summarize FirstSeen=min(TimeGenerated), LastSeen=max(TimeGenerated), Events=count() by SourceIP, DestinationIP, DestinationPort
+| order by Events desc

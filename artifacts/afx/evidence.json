@@ -1,0 +1,49 @@
+{
+  "source": "Public Arbiscan transaction input and receipt fields, manually transcribed 2026-12-07; signature identities from published incident reporting, not independently recovered.",
+  "creationTx": "0x217c45c1272550e0439e53243f2987b7fb3f58b1d33c222597bbb71851b93f74",
+  "finalizationTx": "0x50d0b3ec6c3f5fce0f10abf81540bbb508f421494aa2b3480c4a264b0436547b",
+  "selector": "0x6cc76ee8",
+  "validatorCount": 7,
+  "weightWords": [
+    "594",
+    "595",
+    "595",
+    "594",
+    "594",
+    "595",
+    "595"
+  ],
+  "signatureCount": 5,
+  "reportedSignerIndices": [
+    0,
+    2,
+    3,
+    4,
+    6
+  ],
+  "createdFields": {
+    "destination": "0x2f2974fabc54dba33442261211c06bd20e0feefc",
+    "amountHex": "15f6dc2bdc00",
+    "nonceHex": "a5fb88f9",
+    "message": "558a989f405d706935fa15efee8eac6e32fbba7ea3f70dfd930c66436e7ed8c2",
+    "createdTime": 1784755615
+  },
+  "finalizedFields": {
+    "destination": "0x2f2974fabc54dba33442261211c06bd20e0feefc",
+    "amountHex": "15f6dc2bdc00",
+    "nonceHex": "a5fb88f9",
+    "message": "558a989f405d706935fa15efee8eac6e32fbba7ea3f70dfd930c66436e7ed8c2"
+  },
+  "transferAmountHex": "15f6dc2bdc00",
+  "transferDestination": "0x2f2974fabc54dba33442261211c06bd20e0feefc",
+  "createdAt": "2026-07-22T21:26:55Z",
+  "finalizedAt": "2026-07-22T21:30:25Z",
+  "baseline": {
+    "tx": "0xd38db5f37e75493cb64ca174f2f1f191e4769c8696187d2f8baf99dbed1b72a3",
+    "date": "2026-07-07T06:02:48Z",
+    "signatureCount": 7,
+    "amountHex": "9c29bc",
+    "event": "FailedWithdrawal",
+    "errorCode": 0
+  }
+}
