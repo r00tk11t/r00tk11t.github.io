@@ -3,7 +3,7 @@ layout: research-article
 title: "TuxBot v3 Evolution: Investigating an IoT Botnet"
 date: 2026-12-07
 published_at: '2026-12-07T08:50:34Z'
-research_date_label: 'Original CoreAck publication'
+research_date_label: 'Original publication'
 original_publication_url: https://coreack.com/blog/tuxbot-v3-evolution-iot-botnet-coreack-dfir-threat-research
 research_update_published_at: '2026-12-07T09:15:05Z'
 research_date: 2026-07-18
@@ -21,7 +21,7 @@ A compromised router or camera does not have to stop working to become part of a
 
 TuxBot v3 Evolution is an example of this problem. The framework combines familiar IoT infection techniques with an extensive build system and signs of LLM-assisted development. Some of its components are unfinished, but the features that work are enough to make it a serious concern for defenders.
 
-This article revisits the DFIR assessment published by CoreAck on July 18, 2026, following the original technical disclosure by Palo Alto Networks Unit 42. The focus here is on how investigators can identify affected devices, reconstruct their activity and establish whether a fleet has been successfully remediated.
+This article revisits a DFIR assessment originally published on July 18, 2026, following the technical disclosure by Palo Alto Networks Unit 42. The earlier publication is identified in the references. The focus here is on how investigators can identify affected devices, reconstruct their activity and establish whether a fleet has been successfully remediated.
 
 ## What is TuxBot?
 
@@ -247,7 +247,7 @@ Telecom equipment, hospitality networks, surveillance systems and smart-city dep
 
 A practical approach is to maintain a reliable device inventory, separate management traffic from ordinary device traffic and retain network telemetry that can identify a physical asset after an alert.
 
-The original CoreAck assessment did not establish confirmed TuxBot victims in the region. This is an exposure-based assessment, not a claim that the framework specifically targeted Saudi Arabia, the GCC or other Middle Eastern countries.
+The earlier DFIR assessment did not establish confirmed TuxBot victims in the region. This is an exposure-based assessment, not a claim that the framework specifically targeted Saudi Arabia, the GCC or other Middle Eastern countries.
 
 ## Conclusion
 
