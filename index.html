@@ -14,11 +14,11 @@ description: Independent technical research and field notes on cybersecurity.
   <div class="section-top"><div><p class="eyebrow">01 / LIBRARY</p><h2>Research archive</h2></div><span class="muted">{{ site.research.size }} published</span></div>
   <div class="filters"><label class="search-label" for="research-search">Search research</label><input type="search" id="research-search" placeholder="Search titles, topics, CVEs…" autocomplete="off"><label class="search-label" for="research-topic">Topic</label><select id="research-topic"><option value="">All topics</option><option>DFIR</option><option>Threat Intelligence</option><option>Malware Analysis</option><option>Vulnerability Research</option><option>Detection Engineering</option><option>Web3 Security</option><option>OT / ICS Security</option></select></div>
   <div id="research-list" class="article-list">
-  {% assign reports = site.research | sort: 'date' | reverse %}
+  {% assign reports = site.research | sort: 'published_at' | reverse %}
   {% for report in reports %}
   <article class="research-card" data-topic="{{ report.topic | escape }}" data-tags="{{ report.tags | join: ' ' | escape }}" data-search="{{ report.title | append: ' ' | append: report.description | append: ' ' | append: report.topic | escape }}">
-    <div class="article-meta"><span class="topic">{{ report.topic | default: 'Research' | escape }}</span><time datetime="{{ report.date | date_to_xmlschema }}">{{ report.date | date: "%d %b %Y" }}</time></div>
-    <h3><a href="{{ report.url | relative_url }}">{{ report.title | escape }}</a></h3><p>{{ report.description | default: report.excerpt | strip_html | escape }}</p>
+    <div class="article-meta"><span class="topic">{{ report.topic | default: 'Research' | escape }}</span><time datetime="{{ report.published_at | default: report.date | date_to_xmlschema }}">Published {{ report.published_at | default: report.date | date: "%d %b %Y" }}</time></div>
+    {% if report.research_date %}<p class="archive-date">{{ report.research_date_label | default: "Original research" | escape }}: {{ report.research_date | date: "%d %b %Y" }}{% if report.last_modified_at %} · Updated {{ report.last_modified_at | date: "%d %b %Y" }}{% endif %}</p>{% endif %}<h3><a href="{{ report.url | relative_url }}">{{ report.title | escape }}</a></h3><p>{{ report.description | default: report.excerpt | strip_html | escape }}</p>
     <a class="read" href="{{ report.url | relative_url }}">Read research <span aria-hidden="true">↗</span></a>
   </article>
   {% endfor %}

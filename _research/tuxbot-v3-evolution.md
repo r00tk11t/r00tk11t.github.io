@@ -2,8 +2,12 @@
 layout: research-article
 title: "TuxBot v3 Evolution: Investigating an IoT Botnet"
 date: 2026-12-07
+published_at: '2026-12-07T08:50:34Z'
+research_date_label: 'Original CoreAck publication'
+original_publication_url: https://coreack.com/blog/tuxbot-v3-evolution-iot-botnet-coreack-dfir-threat-research
+research_update_published_at: '2026-12-07T09:15:05Z'
 research_date: 2026-07-18
-last_modified_at: 2026-12-07
+last_modified_at: '2026-12-07T09:14:19Z'
 version: '1.1'
 artifact_url: /artifacts/tuxbot/
 citation_key: elrefaei2026tuxbot
