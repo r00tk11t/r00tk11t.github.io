@@ -3,6 +3,6 @@ layout: research-site
 ---
 <article class="article-page">
 <a class="read" href="{{ '/' | relative_url }}#research">← All research</a>
-<header class="article-head"><p class="eyebrow">{{ page.topic | default: 'Research' | escape }} / TECHNICAL RESEARCH</p><h1>{{ page.title | escape }}</h1><p class="lede">{{ page.description | escape }}</p><div class="article-meta"><span>By {{ page.author | default: 'r00tk11t' | escape }}</span><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%d %B %Y' }}</time></div>{% if page.tags %}<div class="tags">{% for tag in page.tags %}<span>{{ tag | escape }}</span>{% endfor %}</div>{% endif %}</header>
+<header class="article-head"><p class="eyebrow">{{ page.topic | default: 'Research' | escape }} / TECHNICAL RESEARCH</p><h1>{{ page.title | escape }}</h1><p class="lede">{{ page.description | escape }}</p><div class="article-meta"><span>By {{ page.author | default: 'Elsayed Elrefaei' | escape }}</span><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%d %B %Y' }}</time></div>{% if page.tags %}<div class="tags">{% for tag in page.tags %}<span>{{ tag | escape }}</span>{% endfor %}</div>{% endif %}</header>
 <div class="prose">{{ content }}</div>
 </article>

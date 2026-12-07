@@ -16,10 +16,10 @@ minimal_mistakes_skin    : "dark" # "air", "aqua", "contrast", "dark", "dirt", "
 
 # Site Settings
 locale                   : "en-US"
-title                    : "r00tk11t | Security Research"
+title                    : "Elsayed Elrefaei | Security Research"
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
-name                     : "r00tk11t"
+name                     : "Elsayed Elrefaei"
 description              : "Cybersecurity research, digital forensics, incident response and threat analysis."
 url                      : "https://r00tk11t.github.io"
 baseurl                  : ""
@@ -93,7 +93,7 @@ analytics:
 
 # Site Author
 author:
-  name             : "r00tk11t"
+  name             : "Elsayed Elrefaei"
   avatar           : # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
   bio              : "Cybersecurity researcher."
   location         :

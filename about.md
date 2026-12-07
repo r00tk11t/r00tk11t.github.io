@@ -2,11 +2,11 @@
 layout: research-site
 title: About
 permalink: /about/
-description: About r00tk11t and the focus of this cybersecurity research website.
+description: About Elsayed Elrefaei and the focus of this cybersecurity research website.
 ---
 <section class="article-page">
 <p class="eyebrow">ABOUT / RESEARCHER</p>
-<h1>r00tk11t</h1>
+<h1>Elsayed Elrefaei</h1>
 <p class="lede">Cybersecurity researcher focused on technical investigations, digital forensics and incident response.</p>
 <div class="prose" markdown="1">
 

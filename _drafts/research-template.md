@@ -4,7 +4,7 @@ title: "Research title"
 date: 2026-12-07
 topic: "DFIR"
 description: "A concise summary of the research."
-author: "r00tk11t"
+author: "Elsayed Elrefaei"
 tags: [DFIR, Incident Response]
 published: false
 ---
